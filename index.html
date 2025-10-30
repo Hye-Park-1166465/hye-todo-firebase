@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>할일 관리 앱</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 할일 관리</h1>
+        </header>
+        
+        <div class="todo-form">
+            <input type="text" id="todoInput" placeholder="새로운 할일을 입력하세요..." maxlength="100">
+            <button id="addBtn">추가</button>
+        </div>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">전체</button>
+            <button class="filter-btn" data-filter="pending">진행중</button>
+            <button class="filter-btn" data-filter="completed">완료</button>
+        </div>
+        
+        <div class="todo-stats">
+            <span id="todoCount">총 0개</span>
+            <span id="completedCount">완료 0개</span>
+        </div>
+        
+        <ul id="todoList" class="todo-list">
+            <!-- 할일 목록이 여기에 동적으로 추가됩니다 -->
+        </ul>
+        
+        <div id="emptyState" class="empty-state">
+            <p>📋 아직 할일이 없습니다.</p>
+            <p>새로운 할일을 추가해보세요!</p>
+        </div>
+    </div>
+    
+    <!-- Firebase module (lecture style) -->
+    <script type="module" src="app.js"></script>
+    
+</body>
+</html>
